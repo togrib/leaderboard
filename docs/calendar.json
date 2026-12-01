@@ -3,13 +3,6 @@
   "events": [
     {
       "title": "2.12 cont. + 2.13 - Solving Logarithmic Equations and Inequalities",
-      "date": "2026-11-30",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "2.12 cont. + 2.13 - Solving Logarithmic Equations and Inequalities",
       "date": "2026-12-01",
       "all_day": true,
       "start_time": null,
@@ -95,6 +88,13 @@
     {
       "title": "Get performance logs updated",
       "date": "2026-12-11",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? EOS Self-Eval",
+      "date": "2026-12-14",
       "all_day": true,
       "start_time": null,
       "end_time": null
