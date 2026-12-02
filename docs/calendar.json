@@ -2,13 +2,6 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "2.12 cont. + 2.13 - Solving Logarithmic Equations and Inequalities",
-      "date": "2026-12-01",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
       "title": "2.14 - Logarithmic Modeling",
       "date": "2026-12-02",
       "all_day": true,
@@ -18,6 +11,20 @@
     {
       "title": "2.15 - Semi-Log Plots",
       "date": "2026-12-03",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "Quiz 6 (2.9-2.12)",
+      "date": "2026-12-03",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "Go over Quiz 6 (hopefully)",
+      "date": "2026-12-04",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -95,6 +102,13 @@
     {
       "title": "*? EOS Self-Eval",
       "date": "2026-12-14",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? EOS Self-Eval",
+      "date": "2026-12-15",
       "all_day": true,
       "start_time": null,
       "end_time": null
