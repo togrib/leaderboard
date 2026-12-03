@@ -2,21 +2,14 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "2.14 - Logarithmic Modeling",
-      "date": "2026-12-02",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "2.15 - Semi-Log Plots",
+      "title": "Quiz 6 (2.9-2.12)",
       "date": "2026-12-03",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "Quiz 6 (2.9-2.12)",
+      "title": "2.15 - Semi-Log Plots",
       "date": "2026-12-03",
       "all_day": true,
       "start_time": null,
@@ -109,6 +102,13 @@
     {
       "title": "*? EOS Self-Eval",
       "date": "2026-12-15",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? EOS Self-Eval",
+      "date": "2026-12-16",
       "all_day": true,
       "start_time": null,
       "end_time": null
