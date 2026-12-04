@@ -2,13 +2,6 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "*? Review",
-      "date": "2026-12-04",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
       "title": "Go over Quiz 6 (hopefully)",
       "date": "2026-12-04",
       "all_day": true,
@@ -16,6 +9,27 @@
       "end_time": null
     },
     {
+      "title": "2.15 - Semi-Log Plots",
+      "date": "2026-12-04",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? Review",
+      "date": "2026-12-04",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "Review",
+      "date": "2026-12-07",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
       "title": "Get performance logs updated",
       "date": "2026-12-07",
       "all_day": true,
@@ -23,8 +37,8 @@
       "end_time": null
     },
     {
-      "title": "*? Review",
-      "date": "2026-12-07",
+      "title": "Review",
+      "date": "2026-12-08",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -37,8 +51,8 @@
       "end_time": null
     },
     {
-      "title": "*? Review",
-      "date": "2026-12-08",
+      "title": "Unit 2B Exam",
+      "date": "2026-12-09",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -51,21 +65,7 @@
       "end_time": null
     },
     {
-      "title": "*? Unit 2B Exam",
-      "date": "2026-12-09",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
       "title": "Get performance logs updated",
-      "date": "2026-12-10",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "*? Unit 2B Exam",
       "date": "2026-12-10",
       "all_day": true,
       "start_time": null,
@@ -79,35 +79,42 @@
       "end_time": null
     },
     {
-      "title": "*? EOS Self-Eval",
+      "title": "EOS Self-Eval",
       "date": "2026-12-14",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "*? EOS Self-Eval",
+      "title": "EOS Self-Eval",
       "date": "2026-12-15",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "*? EOS Self-Eval",
+      "title": "EOS Self-Eval",
       "date": "2026-12-16",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "*? EOS Self-Eval",
+      "title": "Alumni visit (college chat)",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "*? last day for 2.9-2.14 reassessments",
+      "title": "last day for 2.9-2.14 reassessments",
+      "date": "2026-12-17",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "EOS Self-Eval",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
