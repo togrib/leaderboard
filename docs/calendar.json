@@ -2,15 +2,8 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "Quiz 6 (2.9-2.12)",
-      "date": "2026-12-03",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "2.15 - Semi-Log Plots",
-      "date": "2026-12-03",
+      "title": "*? Review",
+      "date": "2026-12-04",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -23,8 +16,8 @@
       "end_time": null
     },
     {
-      "title": "*? Review",
-      "date": "2026-12-04",
+      "title": "Get performance logs updated",
+      "date": "2026-12-07",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -38,7 +31,7 @@
     },
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -52,7 +45,7 @@
     },
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -66,20 +59,13 @@
     },
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-09",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "*? Unit 2B Exam",
       "date": "2026-12-10",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "Get performance logs updated",
+      "title": "*? Unit 2B Exam",
       "date": "2026-12-10",
       "all_day": true,
       "start_time": null,
@@ -109,6 +95,20 @@
     {
       "title": "*? EOS Self-Eval",
       "date": "2026-12-16",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? EOS Self-Eval",
+      "date": "2026-12-17",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "*? last day for 2.9-2.14 reassessments",
+      "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
       "end_time": null
