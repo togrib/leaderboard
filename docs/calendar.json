@@ -2,14 +2,14 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "Go over Quiz 6 (hopefully)",
+      "title": "2.15 - Semi-Log Plots",
       "date": "2026-12-04",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "2.15 - Semi-Log Plots",
+      "title": "Go over Quiz 6 (hopefully)",
       "date": "2026-12-04",
       "all_day": true,
       "start_time": null,
@@ -23,6 +23,13 @@
       "end_time": null
     },
     {
+      "title": "Get performance logs updated",
+      "date": "2026-12-07",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
       "title": "Review",
       "date": "2026-12-07",
       "all_day": true,
@@ -31,7 +38,7 @@
     },
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -45,20 +52,13 @@
     },
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-08",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "Unit 2B Exam",
       "date": "2026-12-09",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "Get performance logs updated",
+      "title": "Unit 2B Exam",
       "date": "2026-12-09",
       "all_day": true,
       "start_time": null,
@@ -107,14 +107,14 @@
       "end_time": null
     },
     {
-      "title": "last day for 2.9-2.14 reassessments",
+      "title": "EOS Self-Eval",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "EOS Self-Eval",
+      "title": "last day for 2.9-2.14 reassessments",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
