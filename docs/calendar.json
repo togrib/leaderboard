@@ -3,20 +3,6 @@
   "events": [
     {
       "title": "Get performance logs updated",
-      "date": "2026-12-07",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "Review",
-      "date": "2026-12-07",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "Get performance logs updated",
       "date": "2026-12-08",
       "all_day": true,
       "start_time": null,
@@ -79,14 +65,14 @@
       "end_time": null
     },
     {
-      "title": "last day for 2.9-2.14 reassessments",
+      "title": "Alumni visit (college chat)",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
       "end_time": null
     },
     {
-      "title": "Alumni visit (college chat)",
+      "title": "last day for 2.9-2.14 reassessments",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
