@@ -161,6 +161,22 @@ TOPICS = [
     {"label": "2.8", "name": "Inverse Functions",
      "practice_columns": ["CYUP - 2.8"],
      "mastery_columns": ["Unit 2A > 2.8 result"]},
+
+    {"label": "2.9", "name": "Logarithmic Expressions",
+     "practice_columns": ["CYUP - 2.9"],
+     "mastery_columns": ["Unit 2B > 2.9 result"]},
+
+    {"label": "2.ten", "name": "Inverse of Exponential Functions",
+     "practice_columns": ["CYUP - 2.10"],
+     "mastery_columns": ["Unit 2B > 2.ten result"]},
+
+    {"label": "2.11", "name": "Logarithmic Functions",
+     "practice_columns": ["CYUP - 2.11"],
+     "mastery_columns": ["Unit 2B > 2.11 result"]},
+
+    {"label": "2.12", "name": "Logarithmic Function Manipulation",
+     "practice_columns": ["CYUP - 2.12"],
+     "mastery_columns": ["Unit 2B > 2.12 result"]},
 ]
 
 
