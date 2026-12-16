@@ -177,6 +177,18 @@ TOPICS = [
     {"label": "2.12", "name": "Logarithmic Function Manipulation",
      "practice_columns": ["CYUP - 2.12"],
      "mastery_columns": ["Unit 2B > 2.12 result"]},
+
+    {"label": "2.13", "name": "Logrithmic Equations and Inequalities",
+     "practice_columns": ["CYUP - 2.13"],
+     "mastery_columns": ["Unit 2B > 2.13 result"]},
+
+    {"label": "2.14", "name": "Logarithmic Context and Data Modeling",
+     "practice_columns": ["CYUP - 2.14"],
+     "mastery_columns": ["Unit 2B > 2.14 result"]},
+
+    {"label": "2.15", "name": "Semi-log Plots",
+     "practice_columns": ["CYUP - 2.15"],
+     "mastery_columns": ["Unit 2B > 2.15 result"]},
 ]
 
 

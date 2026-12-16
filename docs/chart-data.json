@@ -1,5 +1,5 @@
 {
-  "updated": "12/10/2026",
+  "updated": "12/16/2026",
   "topics": [
     {
       "label": "1.1+1.2",
@@ -32,7 +32,7 @@
       "label": "1.5",
       "name": "Poly & Complex Zeros",
       "unit": "Unit 1A",
-      "practice_mean": 2.7015,
+      "practice_mean": 2.7122,
       "no_practice_mean": 2.4411,
       "n_practice": 59,
       "n_no_practice": 72
@@ -59,19 +59,19 @@
       "label": "1.8",
       "name": "Rational & Zeros",
       "unit": "Unit 1B",
-      "practice_mean": 3.0478,
-      "no_practice_mean": 2.4921,
-      "n_practice": 68,
-      "n_no_practice": 63
+      "practice_mean": 3.0326,
+      "no_practice_mean": 2.5,
+      "n_practice": 69,
+      "n_no_practice": 62
     },
     {
       "label": "1.9+1.10",
       "name": "Vertical Asymptotes & Holes",
       "unit": "Unit 1B",
-      "practice_mean": 3.0948,
-      "no_practice_mean": 2.6215,
-      "n_practice": 60,
-      "n_no_practice": 71
+      "practice_mean": 3.083,
+      "no_practice_mean": 2.625,
+      "n_practice": 61,
+      "n_no_practice": 70
     },
     {
       "label": "1.11",
@@ -86,10 +86,10 @@
       "label": "1.12",
       "name": "Transformations",
       "unit": "Unit 1B",
-      "practice_mean": 3.2432,
-      "no_practice_mean": 2.7043,
-      "n_practice": 37,
-      "n_no_practice": 93
+      "practice_mean": 3.2105,
+      "no_practice_mean": 2.712,
+      "n_practice": 38,
+      "n_no_practice": 92
     },
     {
       "label": "1.13+1.14",
@@ -104,109 +104,136 @@
       "label": "2.1",
       "name": "Arithmetic and Geometric Sequences",
       "unit": "Unit 2A",
-      "practice_mean": 3.2182,
-      "no_practice_mean": 2.7664,
-      "n_practice": 55,
-      "n_no_practice": 76
+      "practice_mean": 3.1886,
+      "no_practice_mean": 2.777,
+      "n_practice": 57,
+      "n_no_practice": 74
     },
     {
       "label": "2.2",
       "name": "Change in Linear and Exponential Functions",
       "unit": "Unit 2A",
-      "practice_mean": 3.4082,
-      "no_practice_mean": 3.2256,
-      "n_practice": 49,
-      "n_no_practice": 82
+      "practice_mean": 3.3529,
+      "no_practice_mean": 3.2656,
+      "n_practice": 51,
+      "n_no_practice": 80
     },
     {
       "label": "2.3",
       "name": "Exponential Functions",
       "unit": "Unit 2A",
-      "practice_mean": 3.4615,
-      "no_practice_mean": 3.1487,
-      "n_practice": 52,
-      "n_no_practice": 79
+      "practice_mean": 3.467,
+      "no_practice_mean": 3.141,
+      "n_practice": 53,
+      "n_no_practice": 78
     },
     {
       "label": "2.4",
       "name": "Exponential Function Manipulation",
       "unit": "Unit 2A",
-      "practice_mean": 3.5326,
-      "no_practice_mean": 3.4647,
-      "n_practice": 46,
-      "n_no_practice": 85
+      "practice_mean": 3.5426,
+      "no_practice_mean": 3.4583,
+      "n_practice": 47,
+      "n_no_practice": 84
     },
     {
       "label": "2.5",
       "name": "Exponential Function Context and Modeling",
       "unit": "Unit 2A",
-      "practice_mean": 3.0769,
-      "no_practice_mean": 2.7885,
-      "n_practice": 26,
-      "n_no_practice": 104
+      "practice_mean": 3.037,
+      "no_practice_mean": 2.7961,
+      "n_practice": 27,
+      "n_no_practice": 103
     },
     {
       "label": "2.6",
       "name": "Competing Model Function Validation",
       "unit": "Unit 2A",
-      "practice_mean": 3.2414,
-      "no_practice_mean": 2.8911,
-      "n_practice": 29,
-      "n_no_practice": 101
+      "practice_mean": 3.2,
+      "no_practice_mean": 2.9075,
+      "n_practice": 30,
+      "n_no_practice": 100
     },
     {
       "label": "2.7",
       "name": "Composition of Functions",
       "unit": "Unit 2A",
-      "practice_mean": 3.8,
-      "no_practice_mean": 3.6,
-      "n_practice": 30,
-      "n_no_practice": 100
+      "practice_mean": 3.7812,
+      "no_practice_mean": 3.602,
+      "n_practice": 32,
+      "n_no_practice": 98
     },
     {
       "label": "2.8",
       "name": "Inverse Functions",
       "unit": "Unit 2A",
-      "practice_mean": 3.3429,
-      "no_practice_mean": 3.0421,
-      "n_practice": 35,
-      "n_no_practice": 95
+      "practice_mean": 3.3421,
+      "no_practice_mean": 3.0489,
+      "n_practice": 38,
+      "n_no_practice": 92
     },
     {
       "label": "2.9",
       "name": "Logarithmic Expressions",
       "unit": "Unit 2B",
-      "practice_mean": 2.6081,
-      "no_practice_mean": 2.6854,
-      "n_practice": 37,
-      "n_no_practice": 89
+      "practice_mean": 2.6402,
+      "no_practice_mean": 2.7472,
+      "n_practice": 41,
+      "n_no_practice": 88
     },
     {
       "label": "2.ten",
       "name": "Inverse of Exponential Functions",
       "unit": "Unit 2B",
-      "practice_mean": 3.0,
-      "no_practice_mean": 2.8367,
-      "n_practice": 27,
-      "n_no_practice": 98
+      "practice_mean": 3.1528,
+      "no_practice_mean": 3.0175,
+      "n_practice": 36,
+      "n_no_practice": 93
     },
     {
       "label": "2.11",
       "name": "Logarithmic Functions",
       "unit": "Unit 2B",
-      "practice_mean": 3.1739,
-      "no_practice_mean": 2.6796,
-      "n_practice": 23,
-      "n_no_practice": 103
+      "practice_mean": 3.1953,
+      "no_practice_mean": 2.768,
+      "n_practice": 32,
+      "n_no_practice": 97
     },
     {
       "label": "2.12",
       "name": "Logarithmic Function Manipulation",
       "unit": "Unit 2B",
-      "practice_mean": 3.1667,
-      "no_practice_mean": 2.598,
-      "n_practice": 24,
-      "n_no_practice": 102
+      "practice_mean": 3.371,
+      "no_practice_mean": 3.1939,
+      "n_practice": 31,
+      "n_no_practice": 98
+    },
+    {
+      "label": "2.13",
+      "name": "Logrithmic Equations and Inequalities",
+      "unit": "Unit 2B",
+      "practice_mean": 2.7315,
+      "no_practice_mean": 2.535,
+      "n_practice": 27,
+      "n_no_practice": 100
+    },
+    {
+      "label": "2.14",
+      "name": "Logarithmic Context and Data Modeling",
+      "unit": "Unit 2B",
+      "practice_mean": 3.2727,
+      "no_practice_mean": 2.9524,
+      "n_practice": 22,
+      "n_no_practice": 105
+    },
+    {
+      "label": "2.15",
+      "name": "Semi-log Plots",
+      "unit": "Unit 2B",
+      "practice_mean": 3.8571,
+      "no_practice_mean": 3.8962,
+      "n_practice": 21,
+      "n_no_practice": 106
     }
   ]
 }
