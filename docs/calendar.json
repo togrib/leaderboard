@@ -2,22 +2,15 @@
   "timezone": "America/Phoenix",
   "events": [
     {
-      "title": "Go over Unit 2B Exam",
-      "date": "2026-12-15",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "EOS Self-Eval",
-      "date": "2026-12-15",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
       "title": "EOS Self-Eval",
       "date": "2026-12-16",
+      "all_day": true,
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "title": "EOS Self-Eval",
+      "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
       "end_time": null
@@ -31,13 +24,6 @@
     },
     {
       "title": "Alumni visit (college chat)",
-      "date": "2026-12-17",
-      "all_day": true,
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "title": "EOS Self-Eval",
       "date": "2026-12-17",
       "all_day": true,
       "start_time": null,
